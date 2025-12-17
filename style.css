@@ -1,0 +1,202 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff8f0;
+    background-image: url("https://i.pinimg.com/originals/74/97/4e/74974e68289b66fe5b9af8b6ac5c332c.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333;
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #3b3b6d;
+    color: white;
+    padding: 20px 10%;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  .logo {
+    font-size: 32px;
+    font-weight: bold;
+  }
+  
+  /* Search Bar */
+  .searchBar {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+  }
+  
+  .searchBar input {
+    width: 260px;
+    padding: 10px 14px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    transition: border 0.3s ease;
+  }
+  
+  .searchBar input:focus {
+    border-color: #ff7f50;
+    outline: none;
+  }
+  
+  .searchBar button {
+    padding: 10px 18px;
+    background-color: #ff7f50;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .searchBar button:hover {
+    background-color: #e5673c;
+  }
+  
+  /* Main Card Container */
+  .card {
+    display: grid;
+    gap: 30px;
+    padding: 40px 10%;
+    color: white;
+  }
+  
+  /* Movie Card */
+  .movieCard {
+    display: flex;
+    background-color: #ffffffee;
+    padding: 24px;
+    gap: 24px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    align-items: flex-start;
+    flex-wrap: wrap;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .movieCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+  }
+  
+  .movieCard img {
+    width: 250px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  /* Text Section */
+  .cardText {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .cardText h1 {
+    font-size: 26px;
+    color: #2c2c2c;
+  }
+  
+  .cardText p {
+    font-size: 17px;
+    color: #444;
+    line-height: 1.5;
+  }
+  
+  .cardText a {
+    font-weight: bold;
+    color: #ff4500;
+    text-decoration: underline;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: color 0.2s ease;
+  }
+  
+  .cardText a:hover {
+    color: #cc3700;
+  }
+  
+  /* Responsive - Tablet */
+  @media (max-width: 992px) {
+    nav {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 25px 5%;
+    }
+  
+    .searchBar {
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    .searchBar input {
+      width: 100%;
+    }
+  
+    .searchBar button {
+      width: 100%;
+    }
+  
+    .movieCard {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .movieCard img {
+      width: 90%;
+      height: auto;
+    }
+  
+    .cardText {
+      align-items: center;
+    }
+  }
+  
+  /* Responsive - Mobile */
+  @media (max-width: 576px) {
+    .logo {
+      font-size: 24px;
+    }
+  
+    .card {
+      padding: 20px 5%;
+    }
+  
+    .cardText h1 {
+      font-size: 20px;
+    }
+  
+    .cardText p,
+    .cardText a {
+      font-size: 14px;
+    }
+  
+    .searchBar input {
+      font-size: 14px;
+    }
+  
+    .searchBar button {
+      font-size: 14px;
+      padding: 8px;
+    }
+  }
+  
